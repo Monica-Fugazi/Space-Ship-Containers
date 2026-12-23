@@ -1,0 +1,6 @@
+{
+  "name": "StrataForge",
+  "description": "Interactive 3D Docker and Linux container architect, bare-metal installer builder, embedded-metadata artifact packager, and GitHub repository generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
